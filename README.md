@@ -34,7 +34,7 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Cloning
 ```
-$ git clone https://github.com/msuliborski/the-nightmare
+$ git clone https://github.com/Psycho-Cat-Studio/the-nightmare.git
 ```
 
 ### Building
